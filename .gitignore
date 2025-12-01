@@ -1,0 +1,23 @@
+.venv
+# Python
+*.pyc
+__pycache__/
+.venv/
+venv/
+env/
+
+# Terraform
+.terraform/
+*.tfplan
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# Dart
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.idea/
+.vscode/
+build/
